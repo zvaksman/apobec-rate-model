@@ -1,0 +1,18 @@
+
+name: apobec_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.10
+  - cyvcf2
+  - pyfaidx
+  - pandas
+  - numpy
+  - matplotlib
+  - python-docx
+  - pip
+  - pip:
+      - docx2python
